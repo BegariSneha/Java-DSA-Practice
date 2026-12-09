@@ -22,6 +22,7 @@
 | [0001-two-sum](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0013-roman-to-integer) |
+| [0160-intersection-of-two-linked-lists](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [1386-cinema-seat-allocation](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/1386-cinema-seat-allocation) |
 | [2248-intersection-of-multiple-arrays](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -59,6 +60,7 @@
 | [0011-container-with-most-water](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0160-intersection-of-two-linked-lists](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0283-move-zeroes](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
@@ -140,4 +142,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0022-generate-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/BegariSneha/Java-DSA-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
